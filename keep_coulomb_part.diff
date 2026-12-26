@@ -1,0 +1,15 @@
+diff --git a/src/qs_tddfpt2_sbse_utils.F b/src/qs_tddfpt2_sbse_utils.F
+index aea8f0aef..bbb120e8c 100644
+--- a/src/qs_tddfpt2_sbse_utils.F
++++ b/src/qs_tddfpt2_sbse_utils.F
+@@ -136,10 +136,6 @@ CONTAINS
+ 
+       ALLOCATE (tcharge(natom), gtcharge(natom, 1))
+ 
+-      DO ispin = 1, nspins
+-         CALL cp_fm_set_all(res(ispin), 0.0_dp)
+-      END DO
+-
+       DO ispin = 1, nspins
+          ct => work%ctransformed(ispin)
+          CALL cp_fm_get_info(ct, matrix_struct=fmstruct, nrow_global=nsgf)

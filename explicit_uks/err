@@ -1,0 +1,56 @@
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0x7fbd8d43fb2f in ???
+#1  0x7fbd8d5917cd in ???
+#0  0x7f96b503fb2f in ???
+#1  0x7f96b51917cd in ???
+#2  0x7fbd9d486008 in __qs_tddfpt2_utils_MOD_tddfpt_guess_vectors
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_tddfpt2_utils.F:1054
+#2  0x7f96c5152008 in __qs_tddfpt2_utils_MOD_tddfpt_guess_vectors
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_tddfpt2_utils.F:1054
+#3  0x7fbd9d40b3ee in __qs_tddfpt2_methods_MOD_tddfpt_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_tddfpt2_methods.F:1532
+#4  0x7fbd9d40fd97 in __qs_tddfpt2_methods_MOD_tddfpt
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_tddfpt2_methods.F:490
+#3  0x7f96c50d73ee in __qs_tddfpt2_methods_MOD_tddfpt_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_tddfpt2_methods.F:1532
+#4  0x7f96c50dbd97 in __qs_tddfpt2_methods_MOD_tddfpt
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_tddfpt2_methods.F:490
+#5  0x7fbd9cc8fb5c in __qs_energy_utils_MOD_qs_energies_properties
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy_utils.F:203
+#6  0x7fbd9cc878ca in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy.F:192
+#5  0x7f96c495bb5c in __qs_energy_utils_MOD_qs_energies_properties
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy_utils.F:203
+#6  0x7f96c49538ca in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy.F:192
+#7  0x7fbd9beca34e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/force_env_methods.F:288
+#7  0x7f96c3b9634e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/force_env_methods.F:288
+#8  0x7fbd9eeb5adb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:346
+#9  0x7fbd9eeb7544 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:969
+#8  0x7f96c6b81adb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:346
+#9  0x7f96c6b83544 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:969
+#10  0x4041cb in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:408
+#11  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:44
+#10  0x4041cb in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:408
+#11  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:44
+--------------------------------------------------------------------------
+prterun noticed that process rank 0 with PID 1397928 on node login3 exited on
+signal 11 (Segmentation fault).
+--------------------------------------------------------------------------

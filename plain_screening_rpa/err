@@ -1,0 +1,70 @@
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0x7f6e0063fb2f in ???
+#0  0x7fc4b443fb2f in ???
+#1  0x7f6e0ec62034 in __bse_full_diag_MOD_create_a
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/bse_full_diag.F:363
+#2  0x7f6e0ec64570 in __bse_full_diag_MOD_create_a_and_b
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/bse_full_diag.F:539
+#1  0x7fc4c29e3034 in __bse_full_diag_MOD_create_a
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/bse_full_diag.F:363
+#2  0x7fc4c29e5570 in __bse_full_diag_MOD_create_a_and_b
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/bse_full_diag.F:539
+#3  0x7f6e0ec524cf in __bse_main_MOD_bse_solve
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/bse_main.F:461
+#3  0x7fc4c29d34cf in __bse_main_MOD_bse_solve
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/bse_main.F:461
+#4  0x7f6e10ae1d96 in rpa_num_int
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/rpa_main.F:1842
+#5  0x7f6e10ae86b7 in __rpa_main_MOD_rpa_ri_compute_en
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/rpa_main.F:662
+#4  0x7fc4c4862d96 in rpa_num_int
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/rpa_main.F:1842
+#5  0x7fc4c48696b7 in __rpa_main_MOD_rpa_ri_compute_en
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/rpa_main.F:662
+#6  0x7f6e0fa8f068 in __mp2_gpw_MOD_mp2_gpw_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/mp2_gpw.F:542
+#6  0x7fc4c3810068 in __mp2_gpw_MOD_mp2_gpw_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/mp2_gpw.F:542
+#7  0x7f6e0fa7e8c7 in __mp2_MOD_mp2_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/mp2.F:740
+#7  0x7fc4c37ff8c7 in __mp2_MOD_mp2_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/mp2.F:740
+#8  0x7f6e0ff67963 in qs_energies_mp2
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy.F:233
+#9  0x7f6e0ff67963 in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy.F:159
+#8  0x7fc4c3ce8963 in qs_energies_mp2
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy.F:233
+#9  0x7fc4c3ce8963 in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/qs_energy.F:159
+#10  0x7f6e0f1aa34e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/force_env_methods.F:288
+#10  0x7fc4c2f2b34e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/force_env_methods.F:288
+#11  0x7f6e12195adb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:346
+#12  0x7f6e12197544 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:969
+#11  0x7fc4c5f16adb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:346
+#12  0x7fc4c5f18544 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k_runs.F:969
+#13  0x4041cb in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:408
+#14  0x4022ee in main
+#13  0x4041cb in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:408
+#14  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:44
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/81_pr7466_bse_review/source/src/start/cp2k.F:44
+--------------------------------------------------------------------------
+prterun noticed that process rank 1 with PID 1397933 on node login3 exited on
+signal 11 (Segmentation fault).
+--------------------------------------------------------------------------
