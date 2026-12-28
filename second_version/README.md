@@ -25,3 +25,6 @@ Each folder contains the input (`.inp`), the output (`.out`) and the error outpu
 | `sbse_triplet_no_explicit` | the same with `DO_EXPLICIT F` | segmentation fault |
 | `w_only_explicit` | `DO_BSE_W_ONLY` and `DO_EXPLICIT` | stops with a clear message |
 | `explicit_forces` | `H2O_bse_exp.inp` with `RUN_TYPE ENERGY_FORCE` and `&EXCITED_STATES` | stops with a clear message |
+| `sbse_soc` | `H2O_sbse.inp` with `&SOC` | segmentation fault |
+| `short_regtest_original` | regtest `H2O_bse_ao.inp`, 2 MPI ranks x 2 threads | 21.7 s |
+| `short_regtest_3_states_cutoff_300` | the same with `NSTATES 3` and `CUTOFF 300` | 9.1 s, `CheckSum E` 0.60155470 |
