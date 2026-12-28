@@ -1,0 +1,112 @@
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0x14896d43fadf in ???
+#0  0x146f2c03fadf in ???
+#0  0x14f10083fadf in ???
+#1  0x14897e72da73 in __cp_fm_types_MOD_cp_fm_start_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1672
+#2  0x14897e732ae4 in __cp_fm_types_MOD_cp_fm_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1598
+#1  0x146f3d23aa73 in __cp_fm_types_MOD_cp_fm_start_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1672
+#2  0x146f3d23fae4 in __cp_fm_types_MOD_cp_fm_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1598
+#0  0x1554c1e3fadf in ???
+#1  0x14f111bd7a73 in __cp_fm_types_MOD_cp_fm_start_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1672
+#2  0x14f111bdcae4 in __cp_fm_types_MOD_cp_fm_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1598
+#3  0x14897d74ee68 in __qs_tddfpt2_bse_utils_MOD_get_screenedex
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_bse_utils.F:770
+#3  0x146f3c25be68 in __qs_tddfpt2_bse_utils_MOD_get_screenedex
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_bse_utils.F:770
+#4  0x14897d6feb3d in __qs_tddfpt2_methods_MOD_tddfpt
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_methods.F:463
+#4  0x146f3c20bb3d in __qs_tddfpt2_methods_MOD_tddfpt
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_methods.F:463
+#5  0x14897cf7975c in __qs_energy_utils_MOD_qs_energies_properties
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy_utils.F:203
+#6  0x14897cf714ca in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:192
+#5  0x146f3ba8675c in __qs_energy_utils_MOD_qs_energies_properties
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy_utils.F:203
+#3  0x14f110bf8e68 in __qs_tddfpt2_bse_utils_MOD_get_screenedex
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_bse_utils.F:770
+#6  0x146f3ba7e4ca in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:192
+#1  0x1554d302aa73 in __cp_fm_types_MOD_cp_fm_start_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1672
+#2  0x1554d302fae4 in __cp_fm_types_MOD_cp_fm_copy_general
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/fm/cp_fm_types.F:1598
+#4  0x14f110ba8b3d in __qs_tddfpt2_methods_MOD_tddfpt
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_methods.F:463
+#7  0x14897c1a8d0e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/force_env_methods.F:288
+#7  0x146f3acb5d0e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/force_env_methods.F:288
+#5  0x14f11042375c in __qs_energy_utils_MOD_qs_energies_properties
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy_utils.F:203
+#6  0x14f11041b4ca in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:192
+#8  0x14897f1ba1fb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:346
+#9  0x14897f1bbc64 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:969
+#8  0x146f3dcc71fb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:346
+#9  0x146f3dcc8c64 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:969
+#10  0x4041c2 in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:408
+#11  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:44
+#10  0x4041c2 in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:408
+#11  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:44
+#3  0x1554d204be68 in __qs_tddfpt2_bse_utils_MOD_get_screenedex
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_bse_utils.F:770
+#7  0x14f10f652d0e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/force_env_methods.F:288
+#8  0x14f1126641fb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:346
+#9  0x14f112665c64 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:969
+#4  0x1554d1ffbb3d in __qs_tddfpt2_methods_MOD_tddfpt
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_tddfpt2_methods.F:463
+#10  0x4041c2 in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:408
+#11  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:44
+#5  0x1554d187675c in __qs_energy_utils_MOD_qs_energies_properties
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy_utils.F:203
+#6  0x1554d186e4ca in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:192
+#7  0x1554d0aa5d0e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/force_env_methods.F:288
+#8  0x1554d3ab71fb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:346
+#9  0x1554d3ab8c64 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:969
+#10  0x4041c2 in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:408
+#11  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:44
+--------------------------------------------------------------------------
+prterun noticed that process rank 0 with PID 3158448 on node n2login3 exited on
+signal 11 (Segmentation fault).
+--------------------------------------------------------------------------

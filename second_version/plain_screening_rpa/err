@@ -1,0 +1,105 @@
+At line 349 of file /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_full_diag.F
+Fortran runtime error: Attempting to allocate already allocated variable 'ex_env'
+
+Error termination. Backtrace:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0x15014f124b97 in __bse_full_diag_MOD_create_a
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_full_diag.F:349
+#1  0x15014f125160 in __bse_full_diag_MOD_create_a_and_b
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_full_diag.F:525
+#2  0x15014f11344f in __bse_main_MOD_bse_solve
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_main.F:461
+#3  0x150150fad856 in rpa_num_int
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/rpa_main.F:1842
+#4  0x150150fb4177 in __rpa_main_MOD_rpa_ri_compute_en
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/rpa_main.F:662
+#5  0x15014ff57268 in __mp2_gpw_MOD_mp2_gpw_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/mp2_gpw.F:542
+#6  0x15014ff46ac7 in __mp2_MOD_mp2_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/mp2.F:740
+#7  0x150150430563 in qs_energies_mp2
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:233
+#8  0x150150430563 in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:159
+#9  0x15014f667d0e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/force_env_methods.F:288
+#10  0x1501526791fb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:346
+#11  0x15015267ac64 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:969
+#12  0x4041c2 in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:408
+#13  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:44
+#0  0x152fd9c3fadf in ???
+#1  0x152fe84c7eb7 in __bse_full_diag_MOD_create_a
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_full_diag.F:349
+#2  0x152fe84ca160 in __bse_full_diag_MOD_create_a_and_b
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_full_diag.F:525
+#3  0x152fe84b844f in __bse_main_MOD_bse_solve
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_main.F:461
+#4  0x152fea352856 in rpa_num_int
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/rpa_main.F:1842
+#5  0x152fea359177 in __rpa_main_MOD_rpa_ri_compute_en
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/rpa_main.F:662
+#6  0x152fe92fc268 in __mp2_gpw_MOD_mp2_gpw_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/mp2_gpw.F:542
+#7  0x152fe92ebac7 in __mp2_MOD_mp2_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/mp2.F:740
+#8  0x152fe97d5563 in qs_energies_mp2
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:233
+#9  0x152fe97d5563 in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:159
+#10  0x152fe8a0cd0e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/force_env_methods.F:288
+#11  0x152feba1e1fb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:346
+#12  0x152feba1fc64 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:969
+#13  0x4041c2 in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:408
+#14  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:44
+#0  0x152f3243fadf in ???
+#1  0x152f40be1eb7 in __bse_full_diag_MOD_create_a
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_full_diag.F:349
+#2  0x152f40be4160 in __bse_full_diag_MOD_create_a_and_b
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_full_diag.F:525
+#3  0x152f40bd244f in __bse_main_MOD_bse_solve
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/bse_main.F:461
+#4  0x152f42a6c856 in rpa_num_int
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/rpa_main.F:1842
+#5  0x152f42a73177 in __rpa_main_MOD_rpa_ri_compute_en
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/rpa_main.F:662
+#6  0x152f41a16268 in __mp2_gpw_MOD_mp2_gpw_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/mp2_gpw.F:542
+#7  0x152f41a05ac7 in __mp2_MOD_mp2_main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/mp2.F:740
+#8  0x152f41eef563 in qs_energies_mp2
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:233
+#9  0x152f41eef563 in __qs_energy_MOD_qs_energies
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/qs_energy.F:159
+#10  0x152f41126d0e in __force_env_methods_MOD_force_env_calc_energy_force
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/force_env_methods.F:288
+#11  0x152f441381fb in cp2k_run
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:346
+#12  0x152f44139c64 in __cp2k_runs_MOD_run_input
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k_runs.F:969
+#13  0x4041c2 in cp2k
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:408
+#14  0x4022ee in main
+	at /scratch/hpc-prf-dyncrys/eprop2d1_Jan/95_pr7466_second_version/source/src/start/cp2k.F:44
+--------------------------------------------------------------------------
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-n2login3-3158552@1,3]
+   Exit code:    2
+--------------------------------------------------------------------------
