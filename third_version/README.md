@@ -1,7 +1,7 @@
 # Test runs with the third version of cp2k/cp2k pull request 7466 (1 Jan 2027)
 
 One water molecule (or N₂ where stated), inputs of the regtests `QS/regtest-tddfpt-bse` with small changes, commit `e2cab46290`, 4 MPI ranks x 1 thread unless stated otherwise.
-Each folder contains the input (`.inp`), the output (`.out`) and the error output (`err`). Excitation energies in eV, `CheckSum E` (the number compared in the regtests) in Hartree.
+Each folder contains the input (`.inp`), the output (`.out`) and, if kept, the error output (`err`). Excitation energies in eV, `CheckSum E` (the number compared in the regtests) in Hartree.
 
 | Folder | Input | Result |
 |---|---|---|
