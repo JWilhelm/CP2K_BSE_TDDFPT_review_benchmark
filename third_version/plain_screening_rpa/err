@@ -1,0 +1,103 @@
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0x1534d1e3fadf in ???
+#1  0x1534e074a545 in __bse_full_diag_MOD_create_a
+	at <run folder>/source/src/bse_full_diag.F:352
+#2  0x1534e074c870 in __bse_full_diag_MOD_create_a_and_b
+	at <run folder>/source/src/bse_full_diag.F:529
+#3  0x1534e073aab8 in __bse_main_MOD_bse_solve
+	at <run folder>/source/src/bse_main.F:481
+#4  0x1534e25e7c92 in rpa_num_int
+	at <run folder>/source/src/rpa_main.F:1862
+#5  0x1534e25eed13 in __rpa_main_MOD_rpa_ri_compute_en
+	at <run folder>/source/src/rpa_main.F:667
+#6  0x1534e1582b48 in __mp2_gpw_MOD_mp2_gpw_main
+	at <run folder>/source/src/mp2_gpw.F:542
+#7  0x1534e1573023 in __mp2_MOD_mp2_main
+	at <run folder>/source/src/mp2.F:748
+#8  0x1534e1a62123 in qs_energies_mp2
+	at <run folder>/source/src/qs_energy.F:233
+#9  0x1534e1a62123 in __qs_energy_MOD_qs_energies
+	at <run folder>/source/src/qs_energy.F:159
+#10  0x1534e0c91561 in __force_env_methods_MOD_force_env_calc_energy_force
+	at <run folder>/source/src/force_env_methods.F:309
+#11  0x1534e3cb383b in cp2k_run
+	at <run folder>/source/src/start/cp2k_runs.F:346
+#12  0x1534e3cb52a4 in __cp2k_runs_MOD_run_input
+	at <run folder>/source/src/start/cp2k_runs.F:969
+#13  0x4041b5 in cp2k
+	at <run folder>/source/src/start/cp2k.F:408
+#14  0x4022ee in main
+	at <run folder>/source/src/start/cp2k.F:44
+#0  0x14dcf263fadf in ???
+#1  0x14dd00eb5545 in __bse_full_diag_MOD_create_a
+	at <run folder>/source/src/bse_full_diag.F:352
+#2  0x14dd00eb7870 in __bse_full_diag_MOD_create_a_and_b
+	at <run folder>/source/src/bse_full_diag.F:529
+#3  0x14dd00ea5ab8 in __bse_main_MOD_bse_solve
+	at <run folder>/source/src/bse_main.F:481
+#4  0x14dd02d52c92 in rpa_num_int
+	at <run folder>/source/src/rpa_main.F:1862
+#5  0x14dd02d59d13 in __rpa_main_MOD_rpa_ri_compute_en
+	at <run folder>/source/src/rpa_main.F:667
+#6  0x14dd01cedb48 in __mp2_gpw_MOD_mp2_gpw_main
+	at <run folder>/source/src/mp2_gpw.F:542
+#7  0x14dd01cde023 in __mp2_MOD_mp2_main
+	at <run folder>/source/src/mp2.F:748
+#8  0x14dd021cd123 in qs_energies_mp2
+	at <run folder>/source/src/qs_energy.F:233
+#9  0x14dd021cd123 in __qs_energy_MOD_qs_energies
+	at <run folder>/source/src/qs_energy.F:159
+#10  0x14dd013fc561 in __force_env_methods_MOD_force_env_calc_energy_force
+	at <run folder>/source/src/force_env_methods.F:309
+#11  0x14dd0441e83b in cp2k_run
+	at <run folder>/source/src/start/cp2k_runs.F:346
+#12  0x14dd044202a4 in __cp2k_runs_MOD_run_input
+	at <run folder>/source/src/start/cp2k_runs.F:969
+#13  0x4041b5 in cp2k
+	at <run folder>/source/src/start/cp2k.F:408
+#14  0x4022ee in main
+	at <run folder>/source/src/start/cp2k.F:44
+#0  0x14ee7743fadf in ???
+#1  0x14ee85b7c545 in __bse_full_diag_MOD_create_a
+	at <run folder>/source/src/bse_full_diag.F:352
+#2  0x14ee85b7e870 in __bse_full_diag_MOD_create_a_and_b
+	at <run folder>/source/src/bse_full_diag.F:529
+#3  0x14ee85b6cab8 in __bse_main_MOD_bse_solve
+	at <run folder>/source/src/bse_main.F:481
+#4  0x14ee87a19c92 in rpa_num_int
+	at <run folder>/source/src/rpa_main.F:1862
+#5  0x14ee87a20d13 in __rpa_main_MOD_rpa_ri_compute_en
+	at <run folder>/source/src/rpa_main.F:667
+#6  0x14ee869b4b48 in __mp2_gpw_MOD_mp2_gpw_main
+	at <run folder>/source/src/mp2_gpw.F:542
+#7  0x14ee869a5023 in __mp2_MOD_mp2_main
+	at <run folder>/source/src/mp2.F:748
+#8  0x14ee86e94123 in qs_energies_mp2
+	at <run folder>/source/src/qs_energy.F:233
+#9  0x14ee86e94123 in __qs_energy_MOD_qs_energies
+	at <run folder>/source/src/qs_energy.F:159
+#10  0x14ee860c3561 in __force_env_methods_MOD_force_env_calc_energy_force
+	at <run folder>/source/src/force_env_methods.F:309
+#11  0x14ee890e583b in cp2k_run
+	at <run folder>/source/src/start/cp2k_runs.F:346
+#12  0x14ee890e72a4 in __cp2k_runs_MOD_run_input
+	at <run folder>/source/src/start/cp2k_runs.F:969
+#13  0x4041b5 in cp2k
+	at <run folder>/source/src/start/cp2k.F:408
+#14  0x4022ee in main
+	at <run folder>/source/src/start/cp2k.F:44
+--------------------------------------------------------------------------
+prterun noticed that process rank 1 with PID 1307664 on node <node> exited on
+signal 11 (Segmentation fault).
+--------------------------------------------------------------------------

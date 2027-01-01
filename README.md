@@ -41,3 +41,5 @@ The regtest checks the square root of the sum of squares of all ten energies (`C
 | `plain_screening_rpa` | `H2O.inp` with `&SCREENING_IN_W RPA` | segmentation fault |
 | `explicit_nlumo8` | `H2O_bse_exp.inp` with `NLUMO 8` | stops with a failed assertion |
 | `plain_nlumo8` | `H2O.inp` with `NLUMO 8` | stops with an error |
+
+The folder [`third_version`](third_version) contains the runs with the version of 31 Dec 2026.
