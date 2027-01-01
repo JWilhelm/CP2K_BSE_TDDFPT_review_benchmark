@@ -7,7 +7,7 @@ Each folder contains the input (`.inp`), the output (`.out`) and, if kept, the e
 |---|---|---|
 | `H2O_bse_exp` | regtest `H2O_bse_exp.inp` | 7.805 |
 | `explicit_soc` | `H2O_bse_exp.inp` with `&SOC` | triplet first (6.823), then the singlet with W = 0: 17.161 instead of 7.805; stops afterwards because the potential has no SOC parameters |
-| `explicit_kernel_none` | `H2O_bse_exp.inp` with `KERNEL NONE` | 16.412, W = 0 without a message |
+| `explicit_kernel_none` | `H2O_bse_exp.inp` with `KERNEL NONE` | 16.413, W = 0 without a message |
 | `explicit_reduced` | `H2O_bse_exp.inp` with `&REDUCED_EXCITATION_SPACE`, only the two highest occupied orbitals active | 6.883 without a message |
 | `plain_reduced` | the same with `DO_EXPLICIT F` | stops: "cp_fm_matvec: incompatible dimensions" |
 | `ao_cholesky_reduced` | the same with `DO_AO` | stops with a clear message |
